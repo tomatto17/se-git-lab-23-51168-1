@@ -1,0 +1,13 @@
+Card: A-02
+Title: Add New Students
+
+User Story:
+As an Admin,
+I want to add new students,
+So that I can register students.
+
+Acceptance Criteria:
+1. The Admin can open an Add Student form with name, student ID, phone, address and pickup point.
+2. Required fields are validated before saving.
+3. New student information is saved.
+4. The new student appears in the student list after saving.
