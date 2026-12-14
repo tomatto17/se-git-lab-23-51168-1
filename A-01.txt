@@ -1,0 +1,13 @@
+Card: A-01
+Title: Admin Login
+
+User Story:
+As an Admin,
+I want to log in with a valid username and password,
+So that I can manage the transportation system.
+
+Acceptance Criteria:
+1. The login page provides username and password fields.
+2. The Admin can log in successfully with valid credentials and reach the admin dashboard.
+3. Invalid credentials are rejected and an error message is shown.
+4. The password is hidden while typing.
